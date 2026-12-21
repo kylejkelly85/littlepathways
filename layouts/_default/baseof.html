@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ if .IsHome }}{{ .Site.Title }} — Pediatric Occupational Therapy{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ .Site.Title }} — Pediatric Occupational Therapy & Family Support{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.tagline }}{{ end }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
   <div class="top-bar">
     <div class="container top-bar-inner">
       <span>{{ .Site.Params.announcement }}</span>
-      <span>📍 {{ .Site.Params.location }}</span>
+      <span>{{ .Site.Params.location }}</span>
     </div>
   </div>
 
@@ -29,7 +29,7 @@
           <a href="{{ .URL }}">{{ .Name }}</a>
         {{ end }}
       </nav>
-      <a href="{{ .Site.Params.consultUrl }}" class="btn btn-primary">Book Free Consult →</a>
+      <a href="{{ .Site.Params.consultUrl }}" class="btn btn-primary">Schedule a Consultation →</a>
     </div>
   </header>
 
@@ -42,14 +42,16 @@
       <div class="footer-grid">
         <div>
           <h4>{{ .Site.Title }}</h4>
-          <p>{{ .Site.Params.tagline }}</p>
-          <p style="font-size:0.86rem; color:#9FB0A7;">Serving families in {{ .Site.Params.location }}.</p>
+          <p style="margin-bottom:0.5rem;">Pediatric Occupational Therapy &amp; Family Support</p>
+          <p style="font-size:0.88rem; color:#9BB0B4; font-style:italic;">Individualized care. Meaningful growth. Stronger families.</p>
+          <p style="font-size:0.84rem; color:#9BB0B4;">In-home · Community-based · Virtual</p>
         </div>
         <div>
           <h4>Explore</h4>
           <ul class="footer-links">
             <li><a href="/#services">Services</a></li>
-            <li><a href="/#about">About</a></li>
+            <li><a href="/#parent-coaching">Parent Coaching</a></li>
+            <li><a href="/#about">About Jenna</a></li>
             <li><a href="/#faqs">FAQs</a></li>
             <li><a href="/posts/">Blog</a></li>
           </ul>
@@ -59,7 +61,8 @@
           <ul class="footer-links">
             <li><a href="{{ .Site.Params.phoneHref }}">📞 {{ .Site.Params.phone }}</a></li>
             <li><a href="mailto:{{ .Site.Params.email }}">✉ {{ .Site.Params.email }}</a></li>
-            <li><a href="{{ .Site.Params.consultUrl }}">Book a Free Consult →</a></li>
+            <li><a href="{{ .Site.Params.website }}">{{ .Site.Params.website }}</a></li>
+            <li><a href="mailto:{{ .Site.Params.email }}">Get Started →</a></li>
           </ul>
         </div>
       </div>
