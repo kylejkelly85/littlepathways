@@ -1,0 +1,22 @@
+{{ define "main" }}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Parent Resources</span>
+      <h1>Blog</h1>
+      <p>Practical guides, sensory tips, and developmental insights for families.</p>
+    </div>
+    <div class="grid-3">
+      {{ range .Pages }}
+      <article class="card">
+        {{ with .Params.cover }}<img src="{{ . }}" alt="{{ $.Title }}" class="post-card-img">{{ end }}
+        <div class="post-meta">{{ .Date.Format "Jan 2, 2006" }}</div>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | truncate 130 }}{{ end }}</p>
+        <a href="{{ .RelPermalink }}" style="color:var(--sage-dark); font-weight:600; margin-top:auto;">Read more →</a>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

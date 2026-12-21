@@ -1,0 +1,274 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Trusted Pediatric Occupational Therapy</span>
+      <h1>{{ .Site.Params.tagline }}</h1>
+      <p class="hero-lead">Personalized, play-based pediatric occupational therapy blending sensory integration, reflex therapy, and family coaching — designed around your child's real life.</p>
+      <div class="hero-actions">
+        <a href="{{ .Site.Params.consultUrl }}" class="btn btn-primary">Book Free 15-Min Consult →</a>
+        <a href="{{ .Site.Params.phoneHref }}" class="btn btn-outline">Call {{ .Site.Params.phone }}</a>
+      </div>
+      <div class="trust-row">
+        <span>OTD-credentialed</span>
+        <span>Research-backed methods</span>
+        <span>Family-centered care</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-visual">
+        Swap this box for your clinic or play-space photo
+      </div>
+      <div class="hero-mini-grid">
+        <div class="mini-pill"><strong>1:1 Care</strong>Personalized plans</div>
+        <div class="mini-pill"><strong>Play-Based</strong>Kids love coming</div>
+        <div class="mini-pill"><strong>Home Tools</strong>Parent coaching</div>
+        <div class="mini-pill"><strong>All Ages</strong>Infants to teens</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats-strip">
+  <div class="container stats-grid">
+    <div class="stat"><strong>5.0 ★</strong><span>Parent reviews</span></div>
+    <div class="stat"><strong>1:1</strong><span>Personalized Care</span></div>
+    <div class="stat"><strong>3</strong><span>Therapy Modalities</span></div>
+    <div class="stat"><strong>Since {{ .Site.Params.foundedYear }}</strong><span>Supporting Families</span></div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Is OT right for your child?</span>
+      <h2>Many parents notice small signs before getting answers.</h2>
+      <p>Tap any that sound familiar. There's no judgment here — just a starting point.</p>
+    </div>
+    <div class="signs-grid" id="signsGrid">
+      <button type="button" class="sign-chip">Sensitive to sounds, textures, or lights</button>
+      <button type="button" class="sign-chip">Struggles with handwriting or fine motor skills</button>
+      <button type="button" class="sign-chip">Difficulty focusing or staying regulated</button>
+      <button type="button" class="sign-chip">Picky eating or feeding challenges</button>
+      <button type="button" class="sign-chip">Big emotions, meltdowns, or anxiety</button>
+      <button type="button" class="sign-chip">Delays in self-care (dressing, toileting)</button>
+    </div>
+    <div class="signs-cta">
+      <p id="signsMessage">Select any that resonate above — we can help you understand what's behind these signs and what to do next.</p>
+      <a href="{{ .Site.Params.consultUrl }}" class="btn btn-primary">Get a Free 15-Min Consult →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Three pathways tailored to your child's unique journey.</h2>
+      <p>Every plan begins with listening — to you, to your child, and to what daily life actually looks like at home.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Occupational Therapy</h3>
+        <p>Foundational 1-on-1 sessions targeting sensory processing, primitive reflex integration, and developmental skills.</p>
+        <ul class="check-list">
+          <li>Sensory integration therapy</li>
+          <li>Reflex integration</li>
+          <li>Parent education and coaching</li>
+        </ul>
+        <a href="{{ .Site.Params.consultUrl }}" class="btn btn-outline" style="margin-top:auto;">Explore →</a>
+      </div>
+      <div class="card">
+        <h3>Focused Intensives</h3>
+        <p>Concentrated multi-day programs designed for rapid skill-building when targeted gains matter most.</p>
+        <ul class="check-list">
+          <li>Accelerated self-care progress</li>
+          <li>Customized daily skill blocks</li>
+          <li>Hands-on caregiver carryover</li>
+        </ul>
+        <a href="{{ .Site.Params.consultUrl }}" class="btn btn-outline" style="margin-top:auto;">Explore →</a>
+      </div>
+      <div class="card">
+        <h3>Small-Group Programs</h3>
+        <p>Seasonal small-group experiences that turn therapy into adventure — play meets clinical skill-building.</p>
+        <ul class="check-list">
+          <li>Play-based social opportunities</li>
+          <li>Focus and regulation in real life</li>
+          <li>Peer confidence building</li>
+        </ul>
+        <a href="{{ .Site.Params.consultUrl }}" class="btn btn-outline" style="margin-top:auto;">Explore →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="portrait-placeholder">
+      <strong style="font-family:'Fraunces',serif; font-size:1.3rem;">{{ .Site.Params.therapistShort }}</strong>
+      <span style="margin-top:0.5rem; font-size:0.9rem;">Add therapist portrait in <code>/static/uploads</code></span>
+    </div>
+    <div>
+      <span class="eyebrow">Meet your child's therapist</span>
+      <h2>A clinician, an educator, and a parent advocate.</h2>
+      <p style="color:var(--ink-soft);">Therapy here isn't a checklist. It's a partnership built on trust, where your child is fully seen and you are fully heard. Every session blends evidence-based techniques with warmth, patience, and deep respect for your family's goals.</p>
+      <div class="cred-grid">
+        <div class="cred-box"><strong>OTD</strong>Doctor of Occupational Therapy</div>
+        <div class="cred-box"><strong>OTR/L</strong>Registered & Licensed</div>
+        <div class="cred-box"><strong>Evidence-Based</strong>Research-informed care</div>
+        <div class="cred-box"><strong>Family-First</strong>Caregiver coaching</div>
+      </div>
+      <a href="{{ .Site.Params.consultUrl }}" class="btn btn-primary">Schedule a Consult →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">What to expect</span>
+      <h2>From your first call to real progress — here's the path.</h2>
+      <p>We've made the process simple and predictable, because the last thing a parent needs is more uncertainty.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h4>Free 15-Minute Consult</h4>
+        <p style="color:var(--ink-soft); font-size:0.92rem;">A no-pressure call to share what's going on and see whether OT is the right fit.</p>
+        <span class="step-meta">15 minutes · No cost</span>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h4>Comprehensive Evaluation</h4>
+        <p style="color:var(--ink-soft); font-size:0.92rem;">A play-based assessment where your child explores and we observe key developmental patterns.</p>
+        <span class="step-meta">90 minutes</span>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h4>Personalized Care Plan</h4>
+        <p style="color:var(--ink-soft); font-size:0.92rem;">A clear written plan covering what we observed, what we recommend, and how we measure progress.</p>
+        <span class="step-meta">Delivered within 1 week</span>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <h4>Therapy + Home Integration</h4>
+        <p style="color:var(--ink-soft); font-size:0.92rem;">Weekly sessions plus practical tools and routines you can use right away at home.</p>
+        <span class="step-meta">Reviewed every 3 months</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Parent Stories</span>
+      <h2>Real progress that transforms daily life.</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="quote-mark">“</div>
+        <p>My son went from refusing to put on socks to dressing himself in three months. He felt safe and supported from day one.</p>
+        <div class="reviewer">
+          <div class="avatar">SJ</div>
+          <div><strong>Sarah J.</strong><br><span style="font-size:0.82rem; color:var(--ink-soft);">Parent of 6-year-old</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="quote-mark">“</div>
+        <p>We've worked with other OTs before, and nothing compares. Our daughter actually looks forward to every session.</p>
+        <div class="reviewer">
+          <div class="avatar">MR</div>
+          <div><strong>Michael R.</strong><br><span style="font-size:0.82rem; color:var(--ink-soft);">Parent of 8-year-old</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="quote-mark">“</div>
+        <p>The home strategies we learned changed our mornings and evenings. My son is more regulated and more confident.</p>
+        <div class="reviewer">
+          <div class="avatar">AT</div>
+          <div><strong>Aisha T.</strong><br><span style="font-size:0.82rem; color:var(--ink-soft);">Parent of 9-year-old</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+{{ if $posts }}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Parent Resources</span>
+      <h2>Latest from the Blog</h2>
+    </div>
+    <div class="grid-3">
+      {{ range first 3 $posts }}
+      <article class="card">
+        {{ with .Params.cover }}<img src="{{ . }}" alt="{{ $.Title }}" class="post-card-img">{{ end }}
+        <div class="post-meta">{{ .Date.Format "Jan 2, 2006" }}</div>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | truncate 110 }}{{ end }}</p>
+        <a href="{{ .RelPermalink }}" style="color:var(--sage-dark); font-weight:600; margin-top:auto;">Read article →</a>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<section class="section section-white" id="faqs">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Common Questions</span>
+      <h2>The questions we hear from almost every parent.</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Do I need a referral from my pediatrician?</summary>
+        <p>No referral required. Many parents reach out directly after noticing signs at home. If you'd like, we can coordinate with your pediatrician throughout care.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What ages do you work with?</summary>
+        <p>We see children from infancy through teen years, tailoring care to your child's developmental stage rather than just their birthday.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you accept insurance?</summary>
+        <p>We are private-pay and provide superbills you can submit to your insurance for out-of-network reimbursement. We'll walk you through the process.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How long until we see results?</summary>
+        <p>Every child is different, but most families notice small shifts within 4–6 sessions and meaningful progress within 3 months. We review progress quarterly.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Your child deserves to feel capable, calm, and connected.</h2>
+    <p>The first conversation costs nothing but 15 minutes. Whether or not we end up working together, you'll leave with clarity about what comes next.</p>
+    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <a href="mailto:{{ .Site.Params.email }}" class="btn btn-light">Book Your Free Consult →</a>
+      <a href="{{ .Site.Params.phoneHref }}" class="btn btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.5);">Call {{ .Site.Params.phone }}</a>
+    </div>
+    <div class="cta-meta">{{ .Site.Params.responseTime }} · Hours: {{ .Site.Params.hours }}</div>
+  </div>
+</section>
+
+<script>
+  const chips = document.querySelectorAll('.sign-chip');
+  const msg = document.getElementById('signsMessage');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chip.classList.toggle('selected');
+      const count = document.querySelectorAll('.sign-chip.selected').length;
+      if (count === 0) {
+        msg.textContent = "Select any that resonate above — we can help you understand what's behind these signs and what to do next.";
+      } else {
+        msg.textContent = `You selected ${count} sign${count > 1 ? 's' : ''}. You're not alone — a free 15-minute consult is a great next step to talk through what you're seeing.`;
+      }
+    });
+  });
+</script>
+{{ end }}
