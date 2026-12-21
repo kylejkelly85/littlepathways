@@ -1,0 +1,33 @@
+media:
+  input: static/uploads
+  output: /uploads
+
+content:
+  - name: posts
+    label: Blog Posts
+    type: collection
+    path: content/posts
+    filename: '{primary}.md'
+    exclude:
+      - _index.md
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Publish Date
+        type: date
+      - name: draft
+        label: Draft (hide from live site)
+        type: boolean
+        default: true
+      - name: cover
+        label: Cover Image
+        type: image
+      - name: description
+        label: Short Summary
+        type: text
+      - name: body
+        label: Post Content
+        type: rich-text
