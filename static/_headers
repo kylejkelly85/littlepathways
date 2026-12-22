@@ -35,3 +35,11 @@
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
+
+/.well-known/http-message-signatures-directory
+  Content-Type: application/http-message-signatures-directory+json; charset=utf-8
+  Content-Digest: sha-256=:1MMRQ1XW0PgS0atpYOuJ7EAEg4FsyLoeOsqE2Iq92nY=:
+  Signature-Input: sig1=("@authority";req "content-digest");created=1797913949;expires=4889289600;keyid="giNpfO6GQKhuv5ZPzbB4n4KxOBkDbVObf9br6h2-iTw";alg="ed25519";nonce="J3h6bXPI1jzAkfPGmgCjjus0qnqREjMDXg7oxQgeUA7VfPrXNpVYCl0Hr2ZjJDKUpsW02dCDsXV6t8E-LkFtXA";tag="http-message-signatures-directory"
+  Signature: sig1=:kTjC5dz8SxbchT4PSOlfMskLxrOhbjNJkpXnKzGdt32CvDz8EbcIIFfirN9cDPVOz6AdoeQLBLQTUjtrRDpWAw==:
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400
