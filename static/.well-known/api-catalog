@@ -4,14 +4,20 @@
       "anchor": "https://littlepathways.org/",
       "service-desc": [
         {
-          "href": "https://littlepathways.org/sitemap.xml",
-          "type": "application/xml"
+          "href": "https://littlepathways.org/.well-known/mcp/server-card.json",
+          "type": "application/mcp-server-card+json"
         }
       ],
       "service-doc": [
         {
           "href": "https://littlepathways.org/",
           "type": "text/html"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://littlepathways.org/.well-known/agent-card.json",
+          "type": "application/json"
         }
       ],
       "status": [

@@ -1,3 +1,13 @@
+// RFC 8288 web links advertising machine-readable agent-discovery resources
+// (RFC 9727, RFC 8631). Served on the homepage via the Link response header
+// and mirrored as <link> elements in the HTML head.
+const AGENT_DISCOVERY_LINKS = [
+  '</.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"',
+  '</.well-known/mcp/server-card.json>; rel="service-desc"; type="application/mcp-server-card+json"',
+  '</>; rel="service-doc"; type="text/html"',
+  '</.well-known/agent-card.json>; rel="describedby"; type="application/json"',
+];
+
 export async function onRequest(context) {
   const { request, next } = context;
   const response = await next();
@@ -10,8 +20,18 @@ export async function onRequest(context) {
   // Clone headers so we can safely add Vary: Accept to BOTH HTML and Markdown responses
   const headers = new Headers(response.headers);
   const existingVary = headers.get("Vary") || "";
-  if (!existingVary.toLowerCase().includes("accept")) {
+  const varyTokens = existingVary
+    .split(",")
+    .map((token) => token.trim().toLowerCase())
+    .filter(Boolean);
+  if (!varyTokens.includes("accept")) {
     headers.set("Vary", existingVary ? `${existingVary}, Accept` : "Accept");
+  }
+
+  // Agent discovery per RFC 8288 / RFC 9727 on the homepage response
+  const { pathname } = new URL(request.url);
+  if (pathname === "/" || pathname === "/index.html") {
+    mergeLinkHeaders(headers, AGENT_DISCOVERY_LINKS);
   }
 
   const accept = request.headers.get("Accept") || "";
@@ -35,6 +55,43 @@ export async function onRequest(context) {
     statusText: response.statusText,
     headers,
   });
+}
+
+// Merge additional RFC 8288 links into the Link header without duplicating
+// links that are already present (e.g. set by the static/_headers edge rules).
+function mergeLinkHeaders(headers, links) {
+  const existing = (headers.get("Link") || "")
+    .split(/,(?=\s*<)/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+
+  const missing = links.filter((link) => {
+    const target = linkTarget(link);
+    const rels = linkRels(link);
+    return !existing.some((part) => {
+      if (linkTarget(part) !== target) {
+        return false;
+      }
+      const existingRels = linkRels(part);
+      return rels.some((rel) => existingRels.includes(rel));
+    });
+  });
+
+  if (missing.length === 0) {
+    return;
+  }
+  headers.set("Link", existing.concat(missing).join(", "));
+}
+
+function linkTarget(link) {
+  const match = link.match(/<([^>]*)>/);
+  return match ? match[1] : null;
+}
+
+function linkRels(link) {
+  const match = link.match(/;\s*rel\s*=\s*(?:"([^"]*)"|([^;,\s]+))/i);
+  const value = match ? (match[1] !== undefined ? match[1] : match[2]) : "";
+  return value.toLowerCase().split(/\s+/).filter(Boolean);
 }
 
 function htmlToMarkdown(html) {

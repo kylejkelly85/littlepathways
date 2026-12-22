@@ -1,3 +1,6 @@
+/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/mcp-server-card+json", </>; rel="service-doc"; type="text/html", </.well-known/agent-card.json>; rel="describedby"; type="application/json"
+
 /.well-known/api-catalog
   Content-Type: application/linkset+json; charset=utf-8
   Access-Control-Allow-Origin: *
