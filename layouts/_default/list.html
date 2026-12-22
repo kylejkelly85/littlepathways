@@ -1,0 +1,36 @@
+{{ define "main" }}
+<section class="relative bg-gradient-to-b from-tealLp-light/60 via-cream to-cream pt-16 pb-20 lg:pt-20 lg:pb-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl mx-auto text-center mb-14">
+      <span class="inline-block bg-greenLp-light text-greenLp text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full mb-4">
+        Parent Resources
+      </span>
+      <h1 class="font-heading text-4xl sm:text-5xl font-bold text-tealLp-dark tracking-tight mb-4">
+        {{ .Title }}
+      </h1>
+      <p class="text-slateSoft text-lg leading-relaxed">
+        Practical guides, sensory tips, and developmental insights for families.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      {{ range .Pages }}
+      <article class="bg-white rounded-3xl p-7 shadow-soft border border-tealLp-light/80 flex flex-col transition-all duration-300 hover:shadow-lift hover:-translate-y-1">
+        <div class="text-xs font-bold uppercase tracking-wider text-greenLp mb-3">
+          {{ .Date.Format "Jan 2, 2006" }}
+        </div>
+        <h2 class="font-heading text-xl font-bold text-tealLp-dark leading-snug mb-3">
+          <a href="{{ .RelPermalink }}" class="hover:text-tealLp transition-colors">{{ .Title }}</a>
+        </h2>
+        <p class="text-slateSoft text-sm leading-relaxed mb-6 flex-grow">
+          {{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 140 }}{{ end }}
+        </p>
+        <a href="{{ .RelPermalink }}" class="inline-flex items-center gap-1.5 text-sm font-bold text-tealLp hover:text-tealLp-dark transition-colors mt-auto">
+          Read more <span aria-hidden="true">→</span>
+        </a>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="relative bg-cream pt-14 pb-20 lg:pt-20 lg:pb-24">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <a href="/posts/" class="inline-flex items-center gap-1.5 text-sm font-semibold text-tealLp hover:text-tealLp-dark mb-8 transition-colors">
+      ← Back to Blog
+    </a>
+
+    <header class="mb-10 pb-8 border-b border-tealLp-light">
+      <div class="text-xs font-bold uppercase tracking-wider text-greenLp mb-3">
+        {{ .Date.Format "January 2, 2006" }}
+      </div>
+      <h1 class="font-heading text-3xl sm:text-5xl font-bold text-tealLp-dark leading-tight tracking-tight mb-4">
+        {{ .Title }}
+      </h1>
+      {{ with .Description }}
+      <p class="text-lg text-slateSoft leading-relaxed">{{ . }}</p>
+      {{ end }}
+    </header>
+
+    <div class="space-y-5 text-charcoal leading-relaxed text-base sm:text-lg [&_h2]:font-heading [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-tealLp-dark [&_h2]:pt-4 [&_h3]:font-heading [&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-tealLp-dark [&_h3]:pt-3 [&_a]:text-tealLp [&_a]:underline [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2 [&_blockquote]:border-l-4 [&_blockquote]:border-yellowLp [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-slateSoft [&_img]:rounded-2xl [&_img]:shadow-soft [&_img]:my-6">
+      {{ .Content }}
+    </div>
+  </div>
+</article>
+{{ end }}
