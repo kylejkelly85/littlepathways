@@ -1,0 +1,9 @@
+{
+  "resource": "https://littlepathways.org/",
+  "authorization_servers": ["https://littlepathways.org"],
+  "scopes_supported": ["site.read", "inquiry.submit"],
+  "bearer_methods_supported": ["header"],
+  "resource_name": "Little Pathways Pediatric OT",
+  "resource_logo_uri": "https://littlepathways.org/uploads/littlepathways.svg",
+  "resource_documentation": "https://littlepathways.org/auth.md"
+}

@@ -1,0 +1,16 @@
+{
+  "issuer": "https://littlepathways.org",
+  "resource": "https://littlepathways.org/",
+  "authorization_servers": ["https://littlepathways.org"],
+  "scopes_supported": ["site.read", "inquiry.submit"],
+  "bearer_methods_supported": ["header"],
+  "agent_auth": {
+    "skill": "https://littlepathways.org/auth.md",
+    "register_uri": "https://littlepathways.org/agent/auth",
+    "claim_uri": "https://littlepathways.org/agent/auth/claim",
+    "identity_types_supported": ["anonymous"],
+    "anonymous": {
+      "credential_types_supported": ["api_key"]
+    }
+  }
+}
