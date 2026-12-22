@@ -1,6 +1,6 @@
 baseURL = "https://littlepathways.org/"
 languageCode = "en-us"
-title = "Little Pathways Development"
+title = "Little Pathways"
 
 [params]
   tagline = "Guiding growth, skills, and confidence, one step at a time."

@@ -95,7 +95,10 @@
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-tealLp-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
       <a href="/" class="flex items-center gap-3 group shrink-0">
-        <img src="/uploads/littlepathways.svg" alt="{{ .Site.Title }} logo" class="w-11 h-11 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105" />
+        <div role="img" aria-label="{{ .Site.Title }} logo"
+            class="w-16 h-16 shrink-0 bg-tealLp-dark transition-transform duration-300 group-hover:scale-105"
+            style="-webkit-mask: url('/uploads/littlepathways.svg') center/contain no-repeat; mask: url('/uploads/littlepathways.svg') center/contain no-repeat;">
+        </div>
         <div class="leading-tight">
           <div class="font-heading text-lg sm:text-xl font-bold text-tealLp-dark tracking-tight">{{ .Site.Title }}</div>
           <div class="text-[11px] font-bold uppercase tracking-wider text-greenLp">Pediatric Occupational Therapy</div>
