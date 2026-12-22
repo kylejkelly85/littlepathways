@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://littlepathways.org/",
+      "service-desc": [
+        {
+          "href": "https://littlepathways.org/sitemap.xml",
+          "type": "application/xml"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://littlepathways.org/",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://littlepathways.org/robots.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

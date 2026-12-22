@@ -1,0 +1,9 @@
+{
+  "entries": [
+    {
+      "identifier": "org.littlepathways/site",
+      "type": "application/mcp-server-card+json",
+      "url": "https://littlepathways.org/.well-known/mcp/server-card.json"
+    }
+  ]
+}

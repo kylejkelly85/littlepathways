@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agentskills.io/schemas/v0.2.0/index.json",
+  "skills": [
+    {
+      "name": "little-pathways-info",
+      "type": "skill-md",
+      "description": "Overview of Little Pathways Pediatric Occupational Therapy services, service areas, and contact methods.",
+      "url": "https://littlepathways.org/llms.txt",
+      "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}

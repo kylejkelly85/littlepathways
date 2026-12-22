@@ -1,0 +1,26 @@
+{
+  "name": "Little Pathways Pediatric OT",
+  "description": "Pediatric occupational therapy practice led by Jenna M. Billmann, MS, OTR/L offering in-home, community-based, and virtual family support.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://littlepathways.org/",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain", "text/markdown"],
+  "skills": [
+    {
+      "id": "practice-info",
+      "name": "Practice Information",
+      "description": "Provides information on pediatric occupational therapy services, hours (Mon-Fri 9:00 AM - 5:00 PM ET), and contact details.",
+      "tags": ["pediatric", "occupational-therapy", "contact"]
+    }
+  ]
+}
