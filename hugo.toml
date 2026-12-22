@@ -12,11 +12,12 @@ title = "Little Pathways Development"
   phoneHref = "tel:8567330002"
   email = "hello@littlepathways.org"
   website = "https://littlepathways.org"
-  hours = "Mon–Fri, 9am–5pm ET"
+  hours = "Mon–Fri: 9:00 AM – 5:00 PM ET"
   responseTime = "Typical response: within 1 business day"
   therapistName = "Jenna M. Billmann, MS, OTR/L"
-  therapistRole = "Occupational Therapist"
+  therapistRole = "Founder & Pediatric Occupational Therapist"
   therapistShort = "Jenna M. Billmann"
+  formspreeId = "YOUR_FORM_ID"
   consultUrl = "#contact"
 
 [menu]
@@ -25,22 +26,22 @@ title = "Little Pathways Development"
     url = "/#services"
     weight = 1
   [[menu.main]]
+    name = "Programs"
+    url = "/#programs"
+    weight = 2
+  [[menu.main]]
     name = "Parent Coaching"
     url = "/#parent-coaching"
-    weight = 2
+    weight = 3
   [[menu.main]]
     name = "About"
     url = "/#about"
-    weight = 3
-  [[menu.main]]
-    name = "FAQs"
-    url = "/#faqs"
     weight = 4
   [[menu.main]]
     name = "Blog"
     url = "/posts/"
     weight = 5
   [[menu.main]]
-    name = "Contact"
-    url = "/#contact"
+    name = "FAQ"
+    url = "/#faq"
     weight = 6

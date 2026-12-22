@@ -1,35 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ if .IsHome }}{{ .Site.Title }} — Pediatric Occupational Therapy & Family Support{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-  <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.tagline }}{{ end }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ if .IsHome }}{{ .Site.Title }} | Pediatric Occupational Therapy &amp; Family Support{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.tagline }}{{ end }}" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FCF9F2',
+            charcoal: '#2A3132',
+            slateSoft: '#525E60',
+            tealLp: {
+              DEFAULT: '#1E6B7B',
+              dark: '#144D59',
+              light: '#E6F2F4'
+            },
+            greenLp: {
+              DEFAULT: '#6B9E78',
+              light: '#EAF3EC'
+            },
+            yellowLp: {
+              DEFAULT: '#E5B94E',
+              light: '#FBF4DF'
+            }
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'Georgia', 'serif'],
+            body: ['DM Sans', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 12px 30px rgba(20, 77, 89, 0.08)',
+            lift: '0 18px 40px rgba(20, 77, 89, 0.12)',
+            pill: '0 8px 20px rgba(30, 107, 123, 0.25)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; background-color: #FCF9F2; color: #2A3132; overflow-x: hidden; }
+    h1, h2, h3, h4, .font-heading { font-family: 'Fraunces', Georgia, serif; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(8px) rotate(-2deg); }
+    }
+    .animate-float-slow { animation: floatSlow 5.5s ease-in-out infinite; }
+    .animate-float-reverse { animation: floatReverse 6.5s ease-in-out infinite; }
+    .blob-frame { border-radius: 58% 42% 48% 52% / 48% 55% 45% 52%; }
+    .blob-frame-alt { border-radius: 44% 56% 52% 48% / 56% 42% 58% 44%; }
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .accordion-content { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.3s ease; }
+    .accordion-item[data-open="true"] .accordion-content { grid-template-rows: 1fr; }
+    .accordion-inner { overflow: hidden; }
+    .accordion-item[data-open="true"] .accordion-icon { transform: rotate(180deg); }
+  </style>
 </head>
-<body>
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <span>{{ .Site.Params.announcement }}</span>
-      <span>{{ .Site.Params.location }}</span>
+<body class="bg-cream text-charcoal antialiased">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-tealLp-dark text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <a href="{{ .Site.Params.phoneHref }}" class="inline-flex items-center gap-1.5 hover:text-yellowLp transition-colors font-semibold">
+          <span>📞</span> <span>{{ .Site.Params.phone }}</span>
+        </a>
+        <a href="mailto:{{ .Site.Params.email }}" class="inline-flex items-center gap-1.5 hover:text-yellowLp transition-colors font-semibold">
+          <span>✉</span> <span>{{ .Site.Params.email }}</span>
+        </a>
+      </div>
+      <div class="hidden sm:flex items-center gap-4 text-white/90 text-xs font-medium">
+        <span>{{ .Site.Params.location }}</span>
+        <span class="opacity-40">|</span>
+        <span>{{ .Site.Params.hours }}</span>
+      </div>
     </div>
   </div>
 
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="/" class="brand">
-        <span class="brand-mark">LP</span>
-        <span>{{ .Site.Title }}</span>
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-tealLp-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center gap-3 group shrink-0">
+        <svg class="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="44" rx="14" fill="#E6F2F4" />
+          <path d="M12 34 C18 32, 20 24, 24 22 C28 20, 30 14, 36 12" stroke="#1E6B7B" stroke-width="3.5" stroke-linecap="round" />
+          <circle cx="15" cy="31" r="3.5" fill="#E5B94E" />
+          <circle cx="24" cy="22" r="4" fill="#6B9E78" />
+          <circle cx="33" cy="14" r="3.5" fill="#1E6B7B" />
+        </svg>
+        <div class="leading-tight">
+          <div class="font-heading text-lg sm:text-xl font-bold text-tealLp-dark tracking-tight">{{ .Site.Title }}</div>
+          <div class="text-[11px] font-bold uppercase tracking-wider text-greenLp">Pediatric Occupational Therapy</div>
+        </div>
       </a>
-      <nav class="nav-links">
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 font-semibold text-sm text-slateSoft">
         {{ range .Site.Menus.main }}
-          <a href="{{ .URL }}">{{ .Name }}</a>
+          <a href="{{ .URL }}" class="hover:text-tealLp transition-colors">{{ .Name }}</a>
         {{ end }}
       </nav>
-      <a href="{{ .Site.Params.consultUrl }}" class="btn btn-primary">Schedule a Consultation →</a>
+
+      <div class="flex items-center gap-3">
+        <a href="/#contact" class="hidden sm:inline-flex items-center gap-2 bg-tealLp hover:bg-tealLp-dark text-white font-semibold text-sm px-5 py-2.5 rounded-full shadow-pill transition-all hover:-translate-y-0.5">
+          Schedule Consult →
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-tealLp-light text-tealLp hover:bg-tealLp hover:text-white transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-tealLp-light px-4 pt-3 pb-6 shadow-lg">
+      <nav class="flex flex-col gap-1 font-semibold text-charcoal">
+        {{ range .Site.Menus.main }}
+          <a href="{{ .URL }}" class="mobile-nav-link px-4 py-3 rounded-xl hover:bg-tealLp-light hover:text-tealLp">{{ .Name }}</a>
+        {{ end }}
+        <a href="/#contact" class="mobile-nav-link mt-3 text-center bg-tealLp hover:bg-tealLp-dark text-white font-semibold px-6 py-3 rounded-full shadow-md">Schedule Consult</a>
+      </nav>
     </div>
   </header>
 
@@ -37,40 +139,84 @@
     {{ block "main" . }}{{ end }}
   </main>
 
-  <footer class="site-footer" id="contact">
-    <div class="container">
-      <div class="footer-grid">
+  <!-- Wavy Footer -->
+  <footer class="relative bg-tealLp-dark text-white pt-16 pb-10 mt-12">
+    <div class="absolute -top-8 sm:-top-11 left-0 right-0 leading-none pointer-events-none">
+      <svg viewBox="0 0 1440 60" class="w-full h-9 sm:h-12 fill-tealLp-dark" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,32 C240,70 480,-6 720,28 C960,62 1200,4 1440,34 L1440,60 L0,60 Z"></path>
+      </svg>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/15">
         <div>
-          <h4>{{ .Site.Title }}</h4>
-          <p style="margin-bottom:0.5rem;">Pediatric Occupational Therapy &amp; Family Support</p>
-          <p style="font-size:0.88rem; color:#9BB0B4; font-style:italic;">Individualized care. Meaningful growth. Stronger families.</p>
-          <p style="font-size:0.84rem; color:#9BB0B4;">In-home · Community-based · Virtual</p>
+          <h3 class="font-heading text-xl font-bold text-white mb-2">{{ .Site.Title }}</h3>
+          <p class="text-white/80 text-sm mb-2">Pediatric Occupational Therapy &amp; Family Support</p>
+          <p class="text-yellowLp text-xs font-semibold italic">Individualized care. Meaningful growth. Stronger families.</p>
         </div>
         <div>
-          <h4>Explore</h4>
-          <ul class="footer-links">
-            <li><a href="/#services">Services</a></li>
-            <li><a href="/#parent-coaching">Parent Coaching</a></li>
-            <li><a href="/#about">About Jenna</a></li>
-            <li><a href="/#faqs">FAQs</a></li>
-            <li><a href="/posts/">Blog</a></li>
+          <h4 class="font-heading text-base font-bold text-white mb-4">Explore</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li><a href="/#services" class="hover:text-yellowLp">Services</a></li>
+            <li><a href="/#programs" class="hover:text-yellowLp">Programs by Age</a></li>
+            <li><a href="/#parent-coaching" class="hover:text-yellowLp">Parent Coaching</a></li>
+            <li><a href="/#about" class="hover:text-yellowLp">About Jenna</a></li>
+            <li><a href="/posts/" class="hover:text-yellowLp">Blog</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
-          <ul class="footer-links">
-            <li><a href="{{ .Site.Params.phoneHref }}">📞 {{ .Site.Params.phone }}</a></li>
-            <li><a href="mailto:{{ .Site.Params.email }}">✉ {{ .Site.Params.email }}</a></li>
-            <li><a href="{{ .Site.Params.website }}">{{ .Site.Params.website }}</a></li>
-            <li><a href="mailto:{{ .Site.Params.email }}">Get Started →</a></li>
+          <h4 class="font-heading text-base font-bold text-white mb-4">Where We Meet</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li>In-Home Services</li>
+            <li>Community-Based Settings</li>
+            <li>Virtual Parent Coaching</li>
+            <li>School Consultation</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading text-base font-bold text-white mb-4">Contact</h4>
+          <ul class="space-y-2.5 text-sm text-white/85">
+            <li><a href="{{ .Site.Params.phoneHref }}" class="hover:text-yellowLp font-semibold">{{ .Site.Params.phone }}</a></li>
+            <li><a href="mailto:{{ .Site.Params.email }}" class="hover:text-yellowLp break-all">{{ .Site.Params.email }}</a></li>
+            <li><a href="{{ .Site.Params.website }}" class="hover:text-yellowLp">{{ .Site.Params.website }}</a></li>
+            <li class="text-white/65 text-xs pt-1">{{ .Site.Params.hours }}</li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>© {{ now.Year }} {{ .Site.Title }} · All rights reserved</span>
-        <span>{{ .Site.Params.hours }}</span>
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/70">
+        <p>© {{ now.Year }} {{ .Site.Title }} · All rights reserved</p>
+        <p>In-home · Community-based · Virtual</p>
       </div>
     </div>
   </footer>
+
+  <script>
+    // Mobile Menu
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // Scroll Reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>

@@ -1,240 +1,260 @@
 {{ define "main" }}
-<section class="hero">
-  <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">{{ .Site.Params.descriptor }}</span>
-      <h1>Every child has their own path. We're here to help them find it.</h1>
-      <p class="hero-lead">At <strong>Little Pathways Development</strong>, we believe meaningful growth begins with understanding the whole child. We provide individualized, play-based pediatric occupational therapy and family support across home, community, and virtual environments.</p>
-      <div class="hero-actions">
-        <a href="mailto:{{ .Site.Params.email }}" class="btn btn-primary">Schedule a Consultation →</a>
-        <a href="#services" class="btn btn-outline">Explore Our Services</a>
-      </div>
-      <div class="trust-row">
-        <span>In-Home</span>
-        <span>Community-Based</span>
-        <span>Virtual</span>
-      </div>
-    </div>
-    <div class="hero-card">
-      <div class="hero-card-visual">
-        <strong>Guiding growth, skills, and confidence, one step at a time.</strong>
-        <span style="font-size:0.9rem; color:var(--ink-soft);">Because every little step forward matters.</span>
-      </div>
-      <div class="hero-mini-grid">
-        <div class="mini-pill"><strong>Whole-Child</strong>Strengths-based care</div>
-        <div class="mini-pill"><strong>Family-Focused</strong>Parent coaching built in</div>
-        <div class="mini-pill"><strong>Flexible</strong>Home, community &amp; virtual</div>
-        <div class="mini-pill"><strong>MS, OTR/L</strong>Licensed pediatric OT</div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- HERO -->
+<section class="relative bg-gradient-to-b from-white via-cream to-tealLp-light/70 pt-10 pb-24 sm:pt-14 sm:pb-28 overflow-hidden">
+  <div class="pointer-events-none absolute top-10 left-[6%] w-5 h-5 rounded-full bg-yellowLp/70 animate-float-slow"></div>
+  <div class="pointer-events-none absolute top-28 right-[8%] w-4 h-4 rounded-full bg-greenLp/50 animate-float-reverse"></div>
 
-<div class="message-strip">
-  <div class="container">
-    <p>“{{ .Site.Params.coreMessage }}”</p>
-  </div>
-</div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+    <div class="text-center lg:text-left">
+      <div class="inline-flex items-center gap-2 bg-yellowLp-light border border-yellowLp/60 text-tealLp-dark font-bold text-xs uppercase tracking-wider px-4 py-1.5 rounded-full mb-5 shadow-sm">
+        <span class="w-2 h-2 rounded-full bg-greenLp"></span>
+        {{ .Site.Params.descriptor }}
+      </div>
+      <h1 class="font-heading text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-tealLp-dark leading-[1.12] tracking-tight mb-5">
+        Every child has their own path. We're here to help them find it.
+      </h1>
+      <p class="text-lg text-slateSoft leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
+        At <strong class="text-tealLp-dark">Little Pathways Development</strong>, we provide individualized, play-based pediatric occupational therapy and family support across home, community, and virtual environments.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
+        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-tealLp hover:bg-tealLp-dark text-white font-semibold text-base px-8 py-3.5 rounded-full shadow-pill transition-all hover:-translate-y-0.5">
+          Schedule a Consultation →
+        </a>
+        <a href="#services" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-yellowLp-light text-tealLp-dark border-2 border-tealLp/20 font-semibold text-base px-8 py-3.5 rounded-full shadow-sm transition-all">
+          Explore Our Services
+        </a>
+      </div>
+      <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 text-sm font-semibold text-tealLp-dark">
+        <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-tealLp-light">✓ In-Home</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-greenLp-light">✓ Community-Based</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-yellowLp-light">✓ Virtual Coaching</span>
+      </div>
+    </div>
 
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Flexible, Individualized Support</span>
-      <h2>Therapy that meets your child where life actually happens.</h2>
-      <p>Services are not restricted to a clinic environment — allowing therapy and family support to fit naturally into everyday routines.</p>
-    </div>
-    <div class="grid-4">
-      <div class="env-card">
-        <h3>In-Home Services</h3>
-        <p style="font-size:0.92rem; color:var(--ink-soft); margin:0;">Therapy within your child's natural environment, incorporating everyday routines and functional activities.</p>
+    <!-- Blob-Framed SVG Illustration -->
+    <div class="relative flex justify-center items-center">
+      <div class="relative w-full max-w-[460px] aspect-square blob-frame bg-gradient-to-br from-tealLp-light via-white to-yellowLp-light border-4 border-white shadow-lift flex items-center justify-center p-6">
+        <svg viewBox="0 0 420 400" class="w-full h-full" role="img" aria-label="Little Pathways stepping stones and growth illustration">
+          <circle cx="210" cy="200" r="165" fill="#EAF3EC" opacity="0.7" />
+          <!-- Winding Path -->
+          <path d="M90 340 C150 280, 120 220, 210 190 C300 160, 260 110, 320 70" fill="none" stroke="#1E6B7B" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 24" opacity="0.3" />
+          <!-- Stepping Stones -->
+          <ellipse cx="115" cy="315" rx="34" ry="18" fill="#E5B94E" />
+          <ellipse cx="165" cy="250" rx="30" ry="16" fill="#6B9E78" />
+          <ellipse cx="220" cy="192" rx="32" ry="17" fill="#1E6B7B" />
+          <ellipse cx="275" cy="130" rx="28" ry="15" fill="#E5B94E" />
+          <ellipse cx="322" cy="76" rx="22" ry="12" fill="#6B9E78" />
+          <!-- Sun -->
+          <g class="animate-float-slow">
+            <circle cx="115" cy="105" r="32" fill="#E5B94E" opacity="0.9" />
+            <circle cx="115" cy="105" r="44" fill="#E5B94E" opacity="0.2" />
+          </g>
+          <!-- Sprout Leaves -->
+          <g class="animate-float-reverse" transform="translate(275, 250)">
+            <path d="M30 60 C30 25, 65 15, 75 22 C70 48, 50 65, 30 60 Z" fill="#6B9E78" />
+            <path d="M30 60 C20 30, -5 28, -12 36 C-6 54, 14 66, 30 60 Z" fill="#1E6B7B" />
+          </g>
+        </svg>
       </div>
-      <div class="env-card">
-        <h3>Community-Based</h3>
-        <p style="font-size:0.92rem; color:var(--ink-soft); margin:0;">Supporting participation, independence, and skill development in meaningful community settings.</p>
-      </div>
-      <div class="env-card">
-        <h3>Virtual Services</h3>
-        <p style="font-size:0.92rem; color:var(--ink-soft); margin:0;">Convenient parent coaching, family education, consultations, and appropriate virtual intervention.</p>
-      </div>
-      <div class="env-card">
-        <h3>Family-Centered Care</h3>
-        <p style="font-size:0.92rem; color:var(--ink-soft); margin:0;">Collaborative strategies that help families carry therapeutic progress into daily life.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-alt" id="services">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Our Services</span>
-      <h2>Six pathways supporting children and their families.</h2>
-      <p>Every plan is tailored to meet your child where they are and help them discover what they're capable of.</p>
-    </div>
-    <div class="grid-3">
-      <div class="card">
-        <h3>Sensory Processing &amp; Integration</h3>
-        <p>Individualized sensory-based interventions promoting regulation, body awareness, attention, and participation.</p>
-        <ul class="check-list">
-          <li>Sensory processing support</li>
-          <li>Sensory exploration</li>
-          <li>Regulation strategies</li>
-          <li>Individualized sensory programs</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Fine Motor &amp; Visual Development</h3>
-        <p>Developing the foundational skills children need for everyday independence, play, and learning.</p>
-        <ul class="check-list">
-          <li>Fine motor &amp; bilateral coordination</li>
-          <li>Hand strength &amp; handwriting readiness</li>
-          <li>Visual-motor integration &amp; perception</li>
-          <li>OT-based oculomotor skill support</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Play-Based Development &amp; DIR/Floortime</h3>
-        <p>Using meaningful play and connection to support engagement, communication, and emotional growth.</p>
-        <ul class="check-list">
-          <li>Child-led play</li>
-          <li>DIR/Floortime-informed strategies</li>
-          <li>Social engagement</li>
-          <li>Developmental skill building</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Parent Coaching &amp; Family Education</h3>
-        <p>Empowering caregivers with practical tools and strategies to support development in everyday routines.</p>
-        <ul class="check-list">
-          <li>Individualized home programs</li>
-          <li>Caregiver education &amp; consultations</li>
-          <li>Sensory strategies</li>
-          <li>Routine development</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>School Advocacy &amp; Educational Support</h3>
-        <p>Educational consultation and parent support to help families collaborate effectively with school teams.</p>
-        <ul class="check-list">
-          <li>IEP and 504 consultation</li>
-          <li>School collaboration</li>
-          <li>OT-related recommendations</li>
-          <li>Accommodations &amp; strategies</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Behavioral &amp; Regulation Support</h3>
-        <p>Addressing the underlying developmental, sensory, and environmental factors that influence behavior.</p>
-        <ul class="check-list">
-          <li>Individualized behavioral planning</li>
-          <li>Co-regulation strategies</li>
-          <li>Transition support</li>
-          <li>Environmental modifications &amp; routines</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="parent-coaching">
-  <div class="container">
-    <div class="coaching-box">
-      <div class="grid-2">
-        <div>
-          <span class="eyebrow">Featured Offering</span>
-          <h2>Parent Coaching &amp; Family Education</h2>
-          <p style="color:var(--ink-soft);">Not every family needs weekly direct therapy to see meaningful progress. Our parent coaching gives caregivers practical, individualized guidance you can put to work immediately at home — available virtually or in person.</p>
-          <a href="mailto:{{ .Site.Params.email }}" class="btn btn-yellow">Learn About Parent Coaching →</a>
+      <div class="hidden sm:flex items-center gap-2.5 bg-white px-4 py-2.5 rounded-2xl shadow-soft absolute top-8 -left-2 animate-float-slow border border-tealLp-light">
+        <span class="w-9 h-9 rounded-xl bg-yellowLp-light text-tealLp-dark flex items-center justify-center font-bold">★</span>
+        <div class="leading-tight">
+          <div class="font-bold text-tealLp-dark text-sm">Whole-Child Focus</div>
+          <div class="text-xs text-slateSoft">Strengths-based care</div>
         </div>
-        <div>
-          <ul class="check-list" style="font-size:0.98rem;">
-            <li>Understanding your child's sensory needs</li>
-            <li>Supporting regulation during everyday routines</li>
-            <li>Making daily transitions easier</li>
-            <li>Building independence with daily activities</li>
-            <li>Supporting play and developmental engagement</li>
-            <li>Preparing for school meetings (IEP / 504)</li>
-            <li>Implementing OT recommendations at home</li>
-          </ul>
+      </div>
+      <div class="hidden sm:flex items-center gap-2.5 bg-white px-4 py-2.5 rounded-2xl shadow-soft absolute bottom-8 -right-2 animate-float-reverse border border-greenLp-light">
+        <span class="w-9 h-9 rounded-xl bg-tealLp-light text-tealLp flex items-center justify-center font-bold">♥</span>
+        <div class="leading-tight">
+          <div class="font-bold text-tealLp-dark text-sm">Family-Centered</div>
+          <div class="text-xs text-slateSoft">Parent coaching built in</div>
         </div>
       </div>
     </div>
   </div>
+
+  <!-- Bottom Wave -->
+  <div class="absolute bottom-0 left-0 right-0 leading-none pointer-events-none">
+    <svg viewBox="0 0 1440 70" class="w-full h-10 sm:h-14 fill-cream" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,32 C240,78 480,-8 720,30 C960,68 1200,4 1440,36 L1440,70 L0,70 Z"></path>
+    </svg>
+  </div>
 </section>
 
-<section class="section section-white" id="about">
-  <div class="container about-grid">
-    <div class="portrait-placeholder">
-      <strong style="font-family:'Fraunces',serif; font-size:1.35rem;">{{ .Site.Params.therapistName }}</strong>
-      <span style="margin-top:0.35rem; font-size:0.95rem;">{{ .Site.Params.therapistRole }}</span>
-      <span style="margin-top:0.75rem; font-size:0.84rem; color:var(--ink-soft);">Upload portrait to <code>/static/uploads</code></span>
+<!-- 4 OVERLAPPING ENVIRONMENT CARDS -->
+<section class="relative z-20 -mt-12 sm:-mt-16 pb-12 sm:pb-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <div class="bg-white rounded-3xl p-6 shadow-soft border-b-4 border-tealLp hover:-translate-y-1 transition-transform">
+      <div class="w-11 h-11 rounded-2xl bg-tealLp-light text-tealLp flex items-center justify-center font-bold mb-3">🏠</div>
+      <h2 class="font-heading text-lg font-bold text-tealLp-dark mb-1">In-Home Services</h2>
+      <p class="text-slateSoft text-sm">Therapy in your child's natural environment using everyday routines.</p>
     </div>
+    <div class="bg-white rounded-3xl p-6 shadow-soft border-b-4 border-greenLp hover:-translate-y-1 transition-transform">
+      <div class="w-11 h-11 rounded-2xl bg-greenLp-light text-greenLp flex items-center justify-center font-bold mb-3">🌳</div>
+      <h2 class="font-heading text-lg font-bold text-tealLp-dark mb-1">Community-Based</h2>
+      <p class="text-slateSoft text-sm">Building participation and independence in real community settings.</p>
+    </div>
+    <div class="bg-white rounded-3xl p-6 shadow-soft border-b-4 border-yellowLp hover:-translate-y-1 transition-transform">
+      <div class="w-11 h-11 rounded-2xl bg-yellowLp-light text-tealLp-dark flex items-center justify-center font-bold mb-3">💻</div>
+      <h2 class="font-heading text-lg font-bold text-tealLp-dark mb-1">Virtual Services</h2>
+      <p class="text-slateSoft text-sm">Convenient parent coaching, consultations, and virtual support.</p>
+    </div>
+    <div class="bg-white rounded-3xl p-6 shadow-soft border-b-4 border-tealLp-dark hover:-translate-y-1 transition-transform">
+      <div class="w-11 h-11 rounded-2xl bg-tealLp-light text-tealLp-dark flex items-center justify-center font-bold mb-3">🤝</div>
+      <h2 class="font-heading text-lg font-bold text-tealLp-dark mb-1">Family-Centered</h2>
+      <p class="text-slateSoft text-sm">Collaborative strategies that carry therapeutic progress into daily life.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES GRID (Interactive Modals) -->
+<section id="services" class="py-16 sm:py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="inline-block bg-tealLp-light text-tealLp font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">Our Services</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-tealLp-dark mb-3">Six Pathways Supporting Children &amp; Families</h2>
+      <p class="text-slateSoft">Click any service below to see common signs it helps and what sessions look like.</p>
+    </div>
+    <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+  </div>
+</section>
+
+<!-- PARENT COACHING HIGHLIGHT BAND -->
+<section id="parent-coaching" class="relative bg-tealLp text-white py-24 overflow-hidden">
+  <div class="absolute top-0 left-0 right-0 leading-none pointer-events-none">
+    <svg viewBox="0 0 1440 60" class="w-full h-9 sm:h-12 fill-white" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,22 C1200,62 960,-6 720,30 C480,66 240,6 0,28 Z"></path></svg>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid lg:grid-cols-2 gap-12 items-center reveal">
     <div>
-      <span class="eyebrow">Meet Your Occupational Therapist</span>
-      <h2>{{ .Site.Params.therapistName }}</h2>
-      <p style="color:var(--ink-soft);">Therapy should be meaningful, individualized, relationship-based, and functional. My goal is to understand each child as a whole person, build on their strengths, and support the skills that matter most in their everyday environments.</p>
-      <div class="cred-grid">
-        <div class="cred-box"><strong>MS, OTR/L</strong>Master's degree in Occupational Therapy</div>
-        <div class="cred-box"><strong>Pediatric &amp; Early Intervention</strong>Hands-on developmental care</div>
-        <div class="cred-box"><strong>School-Based Experience</strong>Collaborating with educators &amp; teams</div>
-        <div class="cred-box"><strong>Leadership &amp; Sensory Spaces</strong>COTA supervision &amp; sensory room design</div>
+      <span class="inline-block bg-white/15 text-yellowLp font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-4">Featured Offering</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mb-4">Little Pathways doesn't just work with children. It equips families to help their children thrive.</h2>
+      <p class="text-white/85 text-lg mb-7">Parent coaching and family education are available both as a standalone virtual service and alongside direct therapy — giving you practical tools you can use immediately.</p>
+      <a href="#contact" class="inline-flex items-center gap-2 bg-yellowLp hover:bg-[#d9aa3c] text-charcoal font-bold px-7 py-3.5 rounded-full shadow-md transition-all">Learn About Parent Coaching →</a>
+    </div>
+    <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-8">
+      <h3 class="font-heading text-xl font-bold text-yellowLp mb-4">Popular Coaching Topics</h3>
+      <ul class="space-y-3 text-white/95 font-medium">
+        <li>✓ Understanding your child's sensory needs</li>
+        <li>✓ Supporting regulation during everyday routines</li>
+        <li>✓ Making daily transitions easier</li>
+        <li>✓ Building independence with daily activities</li>
+        <li>✓ Supporting play and developmental engagement</li>
+        <li>✓ Preparing for school meetings (IEP / 504)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="absolute bottom-0 left-0 right-0 leading-none pointer-events-none">
+    <svg viewBox="0 0 1440 60" class="w-full h-9 sm:h-12 fill-cream" preserveAspectRatio="none"><path d="M0,26 C240,68 480,-4 720,28 C960,60 1200,4 1440,32 L1440,60 L0,60 Z"></path></svg>
+  </div>
+</section>
+
+<!-- AGE-GROUP TABS -->
+<section id="programs" class="py-16 sm:py-20">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+      <span class="inline-block bg-greenLp-light text-greenLp font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">Programs By Stage</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-tealLp-dark mb-3">Support That Grows With Your Child</h2>
+    </div>
+    <div role="tablist" class="flex flex-wrap justify-center gap-3 mb-8">
+      <button type="button" role="tab" aria-selected="true" data-tab="toddlers" class="program-tab px-6 py-3 rounded-full font-semibold text-sm sm:text-base transition-all bg-tealLp text-white shadow-pill">Toddlers (1–3 yrs)</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="preschool" class="program-tab px-6 py-3 rounded-full font-semibold text-sm sm:text-base transition-all bg-white text-slateSoft hover:bg-tealLp-light">Preschool (3–5 yrs)</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="school" class="program-tab px-6 py-3 rounded-full font-semibold text-sm sm:text-base transition-all bg-white text-slateSoft hover:bg-tealLp-light">School Age (5–12 yrs)</button>
+    </div>
+    <div class="bg-white rounded-[2rem] p-7 sm:p-10 shadow-soft border border-tealLp-light">
+      <div id="panel-toddlers" class="program-panel grid md:grid-cols-3 gap-8 items-start">
+        <div class="md:col-span-2">
+          <h3 class="font-heading text-2xl font-bold text-tealLp-dark mb-2">Toddlers (Ages 1–3)</h3>
+          <p class="text-slateSoft mb-4">Gentle, parent-joined play supporting early sensory exploration, hand skills, and smooth daily routines right at home.</p>
+          <div class="grid sm:grid-cols-2 gap-3 text-sm font-semibold">
+            <div class="bg-cream p-3 rounded-xl">● Early grasp &amp; stacking play</div>
+            <div class="bg-cream p-3 rounded-xl">● Sensory exploration &amp; textures</div>
+            <div class="bg-cream p-3 rounded-xl">● Spoon &amp; cup foundations</div>
+            <div class="bg-cream p-3 rounded-xl">● Transitions &amp; calming routines</div>
+          </div>
+        </div>
+        <div class="bg-yellowLp-light rounded-2xl p-5">
+          <h4 class="font-heading font-bold text-tealLp-dark mb-1">Parent Takeaway</h4>
+          <p class="text-sm text-slateSoft">Simple mealtime, bath, and playtime tweaks you can try the very same afternoon.</p>
+        </div>
       </div>
-      <a href="mailto:{{ .Site.Params.email }}" class="btn btn-primary">Schedule a Consultation →</a>
+      <div id="panel-preschool" class="program-panel hidden grid md:grid-cols-3 gap-8 items-start">
+        <div class="md:col-span-2">
+          <h3 class="font-heading text-2xl font-bold text-tealLp-dark mb-2">Preschool (Ages 3–5)</h3>
+          <p class="text-slateSoft mb-4">Building kindergarten readiness through play, crafts, DIR/Floortime strategies, and everyday independence.</p>
+          <div class="grid sm:grid-cols-2 gap-3 text-sm font-semibold">
+            <div class="bg-cream p-3 rounded-xl">● Crayon grasp &amp; scissor skills</div>
+            <div class="bg-cream p-3 rounded-xl">● Zippers, buttons &amp; dressing</div>
+            <div class="bg-cream p-3 rounded-xl">● Attention &amp; circle-time focus</div>
+            <div class="bg-cream p-3 rounded-xl">● Social play &amp; turn-taking</div>
+          </div>
+        </div>
+        <div class="bg-greenLp-light rounded-2xl p-5">
+          <h4 class="font-heading font-bold text-tealLp-dark mb-1">Parent Takeaway</h4>
+          <p class="text-sm text-slateSoft">Fun pre-writing games and morning-routine visual charts to ease busy days.</p>
+        </div>
+      </div>
+      <div id="panel-school" class="program-panel hidden grid md:grid-cols-3 gap-8 items-start">
+        <div class="md:col-span-2">
+          <h3 class="font-heading text-2xl font-bold text-tealLp-dark mb-2">School Age (Ages 5–12)</h3>
+          <p class="text-slateSoft mb-4">Helping elementary kids feel confident in the classroom, at homework time, and in the community.</p>
+          <div class="grid sm:grid-cols-2 gap-3 text-sm font-semibold">
+            <div class="bg-cream p-3 rounded-xl">● Handwriting &amp; visual-motor skills</div>
+            <div class="bg-cream p-3 rounded-xl">● Self-regulation &amp; coping tools</div>
+            <div class="bg-cream p-3 rounded-xl">● IEP / 504 educational consultation</div>
+            <div class="bg-cream p-3 rounded-xl">● Shoe tying &amp; daily independence</div>
+          </div>
+        </div>
+        <div class="bg-tealLp-light rounded-2xl p-5">
+          <h4 class="font-heading font-bold text-tealLp-dark mb-1">Parent Takeaway</h4>
+          <p class="text-sm text-slateSoft">Teacher-ready classroom accommodations and stress-free homework setup ideas.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">How Services Work</span>
-      <h2>A clear, supportive path from your first message to daily progress.</h2>
+<!-- ABOUT JENNA -->
+<section id="about" class="py-16 sm:py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-12 gap-10 items-center reveal">
+    <div class="md:col-span-5 flex justify-center">
+      <div class="w-64 h-72 sm:w-72 sm:h-80 blob-frame-alt bg-gradient-to-br from-tealLp-light to-greenLp-light border-4 border-white shadow-lift flex flex-col items-center justify-center text-center p-6">
+        <strong class="font-heading text-xl text-tealLp-dark">{{ .Site.Params.therapistShort }}</strong>
+        <span class="text-sm font-semibold text-greenLp mt-1">MS, OTR/L</span>
+        <span class="text-xs text-slateSoft mt-3">Upload portrait to <code>/static/uploads</code></span>
+      </div>
     </div>
-    <div class="grid-4">
-      <div class="step-card">
-        <div class="step-num">1</div>
-        <h4>Initial Consultation</h4>
-        <p style="color:var(--ink-soft); font-size:0.92rem;">A friendly conversation to hear your goals, answer questions, and discuss whether in-home, community, or virtual support fits best.</p>
-        <span class="step-meta">Get Started</span>
-      </div>
-      <div class="step-card">
-        <div class="step-num">2</div>
-        <h4>Individualized Evaluation</h4>
-        <p style="color:var(--ink-soft); font-size:0.92rem;">Play-based observation and assessment focused on your child's strengths, sensory profile, and everyday routines.</p>
-        <span class="step-meta">Whole-Child Focus</span>
-      </div>
-      <div class="step-card">
-        <div class="step-num">3</div>
-        <h4>Tailored Plan &amp; Goals</h4>
-        <p style="color:var(--ink-soft); font-size:0.92rem;">Collaborative, practical recommendations built around what matters most to your child and family.</p>
-        <span class="step-meta">Family Partnership</span>
-      </div>
-      <div class="step-card">
-        <div class="step-num">4</div>
-        <h4>Therapy + Parent Coaching</h4>
-        <p style="color:var(--ink-soft); font-size:0.92rem;">Ongoing sessions paired with caregiver tools so progress carries naturally into home, school, and community life.</p>
-        <span class="step-meta">Everyday Growth</span>
+    <div class="md:col-span-7">
+      <span class="inline-block bg-yellowLp-light text-tealLp-dark font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">Meet Your Occupational Therapist</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-tealLp-dark mb-2">{{ .Site.Params.therapistName }}</h2>
+      <p class="text-greenLp font-semibold mb-4">{{ .Site.Params.therapistRole }}</p>
+      <p class="text-slateSoft leading-relaxed mb-6">Therapy should be meaningful, individualized, relationship-based, and functional. My goal is to understand each child as a whole person, build on their strengths, and support the skills that matter most in their everyday environments.</p>
+      <div class="grid sm:grid-cols-2 gap-3 text-sm">
+        <div class="bg-cream p-3.5 rounded-xl border border-tealLp-light"><strong class="text-tealLp-dark block">MS, OTR/L</strong>Master's degree in Occupational Therapy</div>
+        <div class="bg-cream p-3.5 rounded-xl border border-tealLp-light"><strong class="text-tealLp-dark block">Pediatric &amp; Early Intervention</strong>Hands-on developmental care</div>
+        <div class="bg-cream p-3.5 rounded-xl border border-tealLp-light"><strong class="text-tealLp-dark block">School-Based Experience</strong>Collaborating with educators &amp; teams</div>
+        <div class="bg-cream p-3.5 rounded-xl border border-tealLp-light"><strong class="text-tealLp-dark block">Leadership &amp; Sensory Spaces</strong>COTA supervision &amp; sensory room design</div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- LATEST BLOG POSTS (Powered by Pages CMS) -->
 {{ $posts := where .Site.RegularPages "Section" "posts" }}
 {{ if $posts }}
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Parent Resources</span>
-      <h2>Latest from the Blog</h2>
+<section class="py-16 sm:py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+      <span class="inline-block bg-tealLp-light text-tealLp font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">Parent Resources</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-tealLp-dark">Latest from the Blog</h2>
     </div>
-    <div class="grid-3">
+    <div class="grid md:grid-cols-3 gap-7">
       {{ range first 3 $posts }}
-      <article class="card">
-        {{ with .Params.cover }}<img src="{{ . }}" alt="{{ $.Title }}" class="post-card-img">{{ end }}
-        <div class="post-meta">{{ .Date.Format "Jan 2, 2006" }}</div>
-        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        <p>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | truncate 110 }}{{ end }}</p>
-        <a href="{{ .RelPermalink }}" style="color:var(--teal); font-weight:600; margin-top:auto;">Read article →</a>
+      <article class="bg-white rounded-3xl p-6 shadow-soft border border-tealLp-light flex flex-col">
+        {{ with .Params.cover }}<img src="{{ . }}" alt="{{ $.Title }}" class="w-full aspect-[16/10] object-cover rounded-2xl mb-4">{{ end }}
+        <div class="text-xs font-semibold text-greenLp mb-1">{{ .Date.Format "Jan 2, 2006" }}</div>
+        <h3 class="font-heading text-xl font-bold text-tealLp-dark mb-2"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p class="text-slateSoft text-sm mb-4">{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | truncate 110 }}{{ end }}</p>
+        <a href="{{ .RelPermalink }}" class="mt-auto text-tealLp font-semibold text-sm hover:underline">Read article →</a>
       </article>
       {{ end }}
     </div>
@@ -242,42 +262,241 @@
 </section>
 {{ end }}
 
-<section class="section section-white" id="faqs">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Frequently Asked Questions</span>
-      <h2>Helpful answers for families getting started.</h2>
+<!-- FAQ ACCORDION -->
+<section id="faq" class="py-16 sm:py-20 bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <span class="inline-block bg-greenLp-light text-greenLp font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">Common Questions</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-tealLp-dark">Frequently Asked Questions</h2>
     </div>
-    <div class="faq-list">
-      <details class="faq-item">
-        <summary>Where do sessions take place?</summary>
-        <p>Little Pathways Development offers flexible in-home, community-based, and virtual services so support happens in the environments where your child lives, plays, and learns.</p>
-      </details>
-      <details class="faq-item">
-        <summary>How is school advocacy handled?</summary>
-        <p>We provide educational consultation, parent support, and OT-related recommendations to help you collaborate effectively with your child's school team (this is educational consultation, not legal advocacy or representation).</p>
-      </details>
-      <details class="faq-item">
-        <summary>What is visual and oculomotor skill support?</summary>
-        <p>We offer OT-based visual and oculomotor skill support to help with everyday play, learning, and handwriting readiness. This is distinct from optometric vision therapy.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Can we start with just parent coaching?</summary>
-        <p>Yes. Parent coaching and family education are available both as a standalone virtual service and alongside direct therapy for your child.</p>
-      </details>
+    <div class="space-y-4 reveal">
+      <div class="accordion-item bg-cream rounded-2xl border border-tealLp-light overflow-hidden" data-open="true">
+        <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-tealLp-dark text-lg" aria-expanded="true">
+          <span>Where do sessions take place?</span>
+          <svg class="accordion-icon w-5 h-5 text-tealLp shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-content"><div class="accordion-inner px-6 pb-5 text-slateSoft text-sm leading-relaxed">We offer flexible in-home, community-based, and virtual services so support happens in the environments where your child lives, plays, and learns.</div></div>
+      </div>
+      <div class="accordion-item bg-cream rounded-2xl border border-tealLp-light overflow-hidden" data-open="false">
+        <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-tealLp-dark text-lg" aria-expanded="false">
+          <span>How is school advocacy handled?</span>
+          <svg class="accordion-icon w-5 h-5 text-tealLp shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-content"><div class="accordion-inner px-6 pb-5 text-slateSoft text-sm leading-relaxed">We provide educational consultation, parent support, and OT-related recommendations to help you collaborate with your child's school team (not legal advocacy or representation).</div></div>
+      </div>
+      <div class="accordion-item bg-cream rounded-2xl border border-tealLp-light overflow-hidden" data-open="false">
+        <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-tealLp-dark text-lg" aria-expanded="false">
+          <span>What is visual and oculomotor skill support?</span>
+          <svg class="accordion-icon w-5 h-5 text-tealLp shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-content"><div class="accordion-inner px-6 pb-5 text-slateSoft text-sm leading-relaxed">We offer OT-based visual and oculomotor skill support to help with everyday play, learning, and handwriting readiness. This is distinct from optometric vision therapy.</div></div>
+      </div>
+      <div class="accordion-item bg-cream rounded-2xl border border-tealLp-light overflow-hidden" data-open="false">
+        <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between font-heading font-bold text-tealLp-dark text-lg" aria-expanded="false">
+          <span>Can we start with just parent coaching?</span>
+          <svg class="accordion-icon w-5 h-5 text-tealLp shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-content"><div class="accordion-inner px-6 pb-5 text-slateSoft text-sm leading-relaxed">Yes! Parent coaching and family education are available both as a standalone virtual service and alongside direct therapy for your child.</div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="cta-band">
-  <div class="container">
-    <h2>Every child has their own path. Let's take the next step together.</h2>
-    <p>Reach out to schedule a consultation or ask a question about in-home, community-based, or virtual services.</p>
-    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
-      <a href="mailto:{{ .Site.Params.email }}" class="btn btn-light">Email {{ .Site.Params.email }} →</a>
-      <a href="{{ .Site.Params.phoneHref }}" class="btn btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.5);">Call {{ .Site.Params.phone }}</a>
+<!-- CONTACT & FORMSPREE CONSULTATION FORM -->
+<section id="contact" class="py-16 sm:py-24 bg-tealLp-light/50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="inline-block bg-white text-tealLp font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3 shadow-sm">Get In Touch</span>
+      <h2 class="font-heading text-3xl sm:text-4xl font-bold text-tealLp-dark mb-3">Schedule a Consultation</h2>
+      <p class="text-slateSoft">Ready to take the next step? Send a quick note or reach out directly.</p>
     </div>
-    <div class="cta-meta">{{ .Site.Params.responseTime }} · Hours: {{ .Site.Params.hours }}</div>
+
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5 bg-white rounded-[2rem] p-8 shadow-soft border border-tealLp-light space-y-5">
+        <h3 class="font-heading text-2xl font-bold text-tealLp-dark">Contact Information</h3>
+        <a href="{{ .Site.Params.phoneHref }}" class="flex items-center gap-4 p-4 rounded-2xl bg-cream hover:bg-tealLp-light transition-colors">
+          <span class="w-11 h-11 rounded-xl bg-tealLp text-white flex items-center justify-center shrink-0">📞</span>
+          <div><div class="text-xs font-bold uppercase text-slateSoft">Call or Text</div><div class="font-heading font-bold text-lg text-tealLp-dark">{{ .Site.Params.phone }}</div></div>
+        </a>
+        <a href="mailto:{{ .Site.Params.email }}" class="flex items-center gap-4 p-4 rounded-2xl bg-cream hover:bg-yellowLp-light transition-colors">
+          <span class="w-11 h-11 rounded-xl bg-yellowLp text-charcoal flex items-center justify-center shrink-0">✉</span>
+          <div><div class="text-xs font-bold uppercase text-slateSoft">Email</div><div class="font-heading font-bold text-base text-tealLp-dark break-all">{{ .Site.Params.email }}</div></div>
+        </a>
+        <div class="p-4 rounded-2xl bg-cream text-sm text-slateSoft">
+          <strong class="text-tealLp-dark block mb-1">Hours &amp; Response</strong>
+          {{ .Site.Params.hours }}<br>{{ .Site.Params.responseTime }}
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-white rounded-[2rem] p-8 sm:p-10 shadow-soft border border-tealLp-light">
+        <form action="https://formspree.io/f/{{ .Site.Params.formspreeId }}" method="POST" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="parentName" class="block text-sm font-bold text-tealLp-dark mb-1.5">Parent / Guardian Name *</label>
+              <input id="parentName" name="parentName" type="text" required class="w-full px-4 py-3 rounded-xl bg-cream border border-tealLp/20 focus:border-tealLp focus:bg-white outline-none" />
+            </div>
+            <div>
+              <label for="parentEmail" class="block text-sm font-bold text-tealLp-dark mb-1.5">Email Address *</label>
+              <input id="parentEmail" name="email" type="email" required class="w-full px-4 py-3 rounded-xl bg-cream border border-tealLp/20 focus:border-tealLp focus:bg-white outline-none" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="parentPhone" class="block text-sm font-bold text-tealLp-dark mb-1.5">Phone Number</label>
+              <input id="parentPhone" name="phone" type="tel" class="w-full px-4 py-3 rounded-xl bg-cream border border-tealLp/20 focus:border-tealLp focus:bg-white outline-none" />
+            </div>
+            <div>
+              <label for="childAge" class="block text-sm font-bold text-tealLp-dark mb-1.5">Child's Age Group</label>
+              <select id="childAge" name="childAge" class="w-full px-4 py-3 rounded-xl bg-cream border border-tealLp/20 focus:border-tealLp focus:bg-white outline-none">
+                <option value="">Select age group...</option>
+                <option value="Toddler (1-3)">Toddler (1–3 yrs)</option>
+                <option value="Preschool (3-5)">Preschool (3–5 yrs)</option>
+                <option value="School Age (5-12)">School Age (5–12 yrs)</option>
+              </select>
+            </div>
+          </div>
+          <fieldset>
+            <legend class="block text-sm font-bold text-tealLp-dark mb-2">Areas You'd Like to Explore</legend>
+            <div class="flex flex-wrap gap-2.5">
+              <label class="inline-flex items-center gap-2 bg-cream px-3.5 py-2 rounded-full text-sm font-semibold cursor-pointer"><input type="checkbox" name="interests" value="Sensory Processing" class="accent-tealLp" /> Sensory</label>
+              <label class="inline-flex items-center gap-2 bg-cream px-3.5 py-2 rounded-full text-sm font-semibold cursor-pointer"><input type="checkbox" name="interests" value="Fine Motor & Visual" class="accent-tealLp" /> Fine Motor</label>
+              <label class="inline-flex items-center gap-2 bg-cream px-3.5 py-2 rounded-full text-sm font-semibold cursor-pointer"><input type="checkbox" name="interests" value="Parent Coaching" class="accent-tealLp" /> Parent Coaching</label>
+              <label class="inline-flex items-center gap-2 bg-cream px-3.5 py-2 rounded-full text-sm font-semibold cursor-pointer"><input type="checkbox" name="interests" value="School Consultation" class="accent-tealLp" /> School / IEP</label>
+              <label class="inline-flex items-center gap-2 bg-cream px-3.5 py-2 rounded-full text-sm font-semibold cursor-pointer"><input type="checkbox" name="interests" value="Regulation" class="accent-tealLp" /> Regulation</label>
+            </div>
+          </fieldset>
+          <div>
+            <label for="message" class="block text-sm font-bold text-tealLp-dark mb-1.5">How Can We Help? *</label>
+            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-xl bg-cream border border-tealLp/20 focus:border-tealLp focus:bg-white outline-none"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-tealLp hover:bg-tealLp-dark text-white font-heading font-semibold text-lg py-4 rounded-full shadow-pill transition-all">Send Consultation Request</button>
+        </form>
+      </div>
+    </div>
   </div>
 </section>
+
+<!-- SERVICE DETAIL MODAL -->
+<div id="serviceModal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/60 backdrop-blur-sm">
+  <div class="bg-white rounded-[2rem] max-w-lg w-full p-7 sm:p-8 shadow-2xl relative">
+    <button id="closeServiceModal" type="button" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream hover:bg-tealLp-light text-tealLp-dark flex items-center justify-center font-bold">✕</button>
+    <div id="modalBadge" class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3"></div>
+    <h3 id="modalTitle" class="font-heading text-2xl font-bold text-tealLp-dark mb-3"></h3>
+    <p id="modalDesc" class="text-slateSoft text-sm leading-relaxed mb-5"></p>
+    <div class="bg-cream rounded-2xl p-4 mb-5">
+      <h4 class="font-heading font-bold text-tealLp-dark text-sm uppercase mb-2">What We Focus On</h4>
+      <ul id="modalItems" class="space-y-1.5 text-sm text-slateSoft list-disc list-inside"></ul>
+    </div>
+    <div class="flex justify-end">
+      <a href="#contact" id="modalCta" class="bg-tealLp hover:bg-tealLp-dark text-white font-semibold px-6 py-2.5 rounded-full">Ask About This Service →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const SERVICES = [
+    {
+      title: "Sensory Processing & Integration",
+      badge: "Sensory Support",
+      bg: "bg-tealLp-light", text: "text-tealLp",
+      summary: "Supporting children with sensory processing differences through individualized sensory-based interventions promoting regulation, attention, and participation.",
+      items: ["Sensory processing support", "Sensory exploration", "Regulation strategies", "Individualized sensory programs"]
+    },
+    {
+      title: "Fine Motor & Visual Development",
+      badge: "Hands & Learning",
+      bg: "bg-yellowLp-light", text: "text-tealLp-dark",
+      summary: "Developing the foundational skills children need for everyday independence, play, and learning.",
+      items: ["Fine motor & bilateral coordination", "Hand strength & handwriting readiness", "Visual-motor integration & perception", "OT-based oculomotor skill support"]
+    },
+    {
+      title: "Play-Based & DIR/Floortime",
+      badge: "Play & Connection",
+      bg: "bg-greenLp-light", text: "text-greenLp",
+      summary: "Using meaningful play, connection, and individualized developmental strategies to support engagement, communication, and emotional growth.",
+      items: ["Child-led play", "DIR/Floortime-informed strategies", "Social engagement", "Developmental skill building"]
+    },
+    {
+      title: "Parent Coaching & Family Education",
+      badge: "Family Support",
+      bg: "bg-yellowLp-light", text: "text-tealLp-dark",
+      summary: "Empowering parents with practical tools and strategies to support their child's development throughout everyday routines.",
+      items: ["Individualized home programs", "Caregiver education", "Sensory & routine strategies", "Virtual parent consultations"]
+    },
+    {
+      title: "School Advocacy & Educational Support",
+      badge: "School Collaboration",
+      bg: "bg-tealLp-light", text: "text-tealLp",
+      summary: "Helping families understand their child's educational needs and collaborate with school teams (educational consultation, not legal representation).",
+      items: ["IEP and 504 consultation", "School team collaboration", "OT-related recommendations", "Accommodations & classroom strategies"]
+    },
+    {
+      title: "Behavioral & Regulation Support",
+      badge: "Calm & Routines",
+      bg: "bg-greenLp-light", text: "text-greenLp",
+      summary: "Understanding the underlying developmental, sensory, and environmental factors that influence behavior.",
+      items: ["Individualized behavioral planning", "Co-regulation strategies", "Transition support", "Environmental modifications & routines"]
+    }
+  ];
+
+  const grid = document.getElementById('servicesGrid');
+  SERVICES.forEach((s, i) => {
+    const el = document.createElement('article');
+    el.className = 'reveal bg-cream rounded-3xl p-7 border border-tealLp-light shadow-sm hover:shadow-soft transition-all hover:-translate-y-1 flex flex-col justify-between';
+    el.innerHTML = `
+      <div>
+        <span class="inline-block px-3 py-1 rounded-full text-xs font-bold ${s.bg} ${s.text} mb-4">${s.badge}</span>
+        <h3 class="font-heading text-xl font-bold text-tealLp-dark mb-2.5">${s.title}</h3>
+        <p class="text-slateSoft text-sm leading-relaxed mb-5">${s.summary}</p>
+      </div>
+      <button type="button" data-idx="${i}" class="open-svc inline-flex items-center gap-1.5 font-semibold text-sm text-tealLp hover:underline self-start">Learn more →</button>
+    `;
+    grid.appendChild(el);
+  });
+
+  const modal = document.getElementById('serviceModal');
+  const closeBtn = document.getElementById('closeServiceModal');
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.open-svc');
+    if (btn) {
+      const s = SERVICES[Number(btn.dataset.idx)];
+      document.getElementById('modalBadge').className = `inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase mb-3 ${s.bg} ${s.text}`;
+      document.getElementById('modalBadge').textContent = s.badge;
+      document.getElementById('modalTitle').textContent = s.title;
+      document.getElementById('modalDesc').textContent = s.summary;
+      document.getElementById('modalItems').innerHTML = s.items.map(x => `<li>${x}</li>`).join('');
+      modal.classList.remove('hidden');
+    }
+  });
+  const hideModal = () => modal.classList.add('hidden');
+  closeBtn.addEventListener('click', hideModal);
+  document.getElementById('modalCta').addEventListener('click', hideModal);
+  modal.addEventListener('click', e => { if (e.target === modal) hideModal(); });
+
+  // Tabs
+  const tabs = document.querySelectorAll('.program-tab');
+  const panels = document.querySelectorAll('.program-panel');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => {
+        const active = t === tab;
+        t.setAttribute('aria-selected', String(active));
+        t.className = active
+          ? 'program-tab px-6 py-3 rounded-full font-semibold text-sm sm:text-base transition-all bg-tealLp text-white shadow-pill'
+          : 'program-tab px-6 py-3 rounded-full font-semibold text-sm sm:text-base transition-all bg-white text-slateSoft hover:bg-tealLp-light';
+      });
+      panels.forEach(p => p.classList.toggle('hidden', p.id !== `panel-${tab.dataset.tab}`));
+    });
+  });
+
+  // Accordion
+  document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const item = trigger.closest('.accordion-item');
+      const open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', String(!open));
+      trigger.setAttribute('aria-expanded', String(!open));
+    });
+  });
+</script>
 {{ end }}
