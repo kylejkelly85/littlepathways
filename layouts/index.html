@@ -1,8 +1,6 @@
 {{ define "main" }}
 <!-- HERO -->
 <section class="relative bg-gradient-to-b from-white via-cream to-tealLp-light/70 pt-10 pb-24 sm:pt-14 sm:pb-28 overflow-hidden">
-  <div class="pointer-events-none absolute top-10 left-[6%] w-5 h-5 rounded-full bg-yellowLp/70 animate-float-slow"></div>
-  <div class="pointer-events-none absolute top-28 right-[8%] w-4 h-4 rounded-full bg-greenLp/50 animate-float-reverse"></div>
 
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center relative z-10">
     <div class="text-center lg:text-left">
@@ -34,27 +32,9 @@
     <!-- Blob-Framed SVG Illustration -->
     <div class="relative flex justify-center items-center">
       <div class="relative w-full max-w-[460px] aspect-square blob-frame bg-gradient-to-br from-tealLp-light via-white to-yellowLp-light border-4 border-white shadow-lift flex items-center justify-center p-6">
-        <svg viewBox="0 0 420 400" class="w-full h-full" role="img" aria-label="Little Pathways stepping stones and growth illustration">
-          <circle cx="210" cy="200" r="165" fill="#EAF3EC" opacity="0.7" />
-          <!-- Winding Path -->
-          <path d="M90 340 C150 280, 120 220, 210 190 C300 160, 260 110, 320 70" fill="none" stroke="#1E6B7B" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 24" opacity="0.3" />
-          <!-- Stepping Stones -->
-          <ellipse cx="115" cy="315" rx="34" ry="18" fill="#E5B94E" />
-          <ellipse cx="165" cy="250" rx="30" ry="16" fill="#6B9E78" />
-          <ellipse cx="220" cy="192" rx="32" ry="17" fill="#1E6B7B" />
-          <ellipse cx="275" cy="130" rx="28" ry="15" fill="#E5B94E" />
-          <ellipse cx="322" cy="76" rx="22" ry="12" fill="#6B9E78" />
-          <!-- Sun -->
-          <g class="animate-float-slow">
-            <circle cx="115" cy="105" r="32" fill="#E5B94E" opacity="0.9" />
-            <circle cx="115" cy="105" r="44" fill="#E5B94E" opacity="0.2" />
-          </g>
-          <!-- Sprout Leaves -->
-          <g class="animate-float-reverse" transform="translate(275, 250)">
-            <path d="M30 60 C30 25, 65 15, 75 22 C70 48, 50 65, 30 60 Z" fill="#6B9E78" />
-            <path d="M30 60 C20 30, -5 28, -12 36 C-6 54, 14 66, 30 60 Z" fill="#1E6B7B" />
-          </g>
-        </svg>
+        <div class="relative w-full max-w-[460px] aspect-square blob-frame overflow-hidden border-4 border-white shadow-lift bg-tealLp-light">
+          <img src="/uploads/occupational_therapist.jpeg" alt="Pediatric occupational therapy session" class="w-full h-full object-cover" />
+        </div>
       </div>
       <div class="hidden sm:flex items-center gap-2.5 bg-white px-4 py-2.5 rounded-2xl shadow-soft absolute top-8 -left-2 animate-float-slow border border-tealLp-light">
         <span class="w-9 h-9 rounded-xl bg-yellowLp-light text-tealLp-dark flex items-center justify-center font-bold">★</span>
@@ -217,10 +197,8 @@
 <section id="about" class="py-16 sm:py-20 bg-white">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-12 gap-10 items-center reveal">
     <div class="md:col-span-5 flex justify-center">
-      <div class="w-64 h-72 sm:w-72 sm:h-80 blob-frame-alt bg-gradient-to-br from-tealLp-light to-greenLp-light border-4 border-white shadow-lift flex flex-col items-center justify-center text-center p-6">
-        <strong class="font-heading text-xl text-tealLp-dark">{{ .Site.Params.therapistShort }}</strong>
-        <span class="text-sm font-semibold text-greenLp mt-1">MS, OTR/L</span>
-        <span class="text-xs text-slateSoft mt-3">Upload portrait to <code>/static/uploads</code></span>
+      <div class="w-64 h-72 sm:w-72 sm:h-80 blob-frame-alt overflow-hidden border-4 border-white shadow-lift bg-tealLp-light">
+        <img src="/uploads/jenna.jpeg" alt="{{ .Site.Params.therapistName }}" class="w-full h-full object-cover object-top" />
       </div>
     </div>
     <div class="md:col-span-7">
